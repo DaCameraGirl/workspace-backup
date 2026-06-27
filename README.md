@@ -45,7 +45,7 @@
 ---
 
 <p align="center"><img src="docs/readme-divider.svg" width="720" alt="" /></p>
-<p align="center"><img src="https://capsule-render.vercel.app/api?type=rect&color=070b14&height=50&section=header&text=Where%20your%20stuff%20lives%20now&fontSize=22&fontColor=e6edf3" width="720" alt="Where your stuff lives now" /></p>
+<p align="center"><img src="https://capsule-render.vercel.app/api?type=waving&color=0:070b14,100:12102a&height=50&section=header&text=Where%20your%20stuff%20lives%20now&fontSize=22&fontColor=e6edf3&animation=twinkling" width="720" alt="Where your stuff lives now" /></p>
 
 
 | Location | What |
@@ -58,7 +58,7 @@
 ---
 
 <p align="center"><img src="docs/readme-divider.svg" width="720" alt="" /></p>
-<p align="center"><img src="https://capsule-render.vercel.app/api?type=rect&color=070b14&height=50&section=header&text=If%20your%20PC%20dies%20tomorrow&fontSize=22&fontColor=e6edf3" width="720" alt="If your PC dies tomorrow" /></p>
+<p align="center"><img src="https://capsule-render.vercel.app/api?type=waving&color=0:070b14,100:12102a&height=50&section=header&text=If%20your%20PC%20dies%20tomorrow&fontSize=22&fontColor=e6edf3&animation=twinkling" width="720" alt="If your PC dies tomorrow" /></p>
 
 
 1. Sign into **OneDrive** on a new machine — Projects folder restores automatically.
@@ -71,7 +71,7 @@
 ---
 
 <p align="center"><img src="docs/readme-divider.svg" width="720" alt="" /></p>
-<p align="center"><img src="https://capsule-render.vercel.app/api?type=rect&color=070b14&height=50&section=header&text=Quick%20commands&fontSize=22&fontColor=e6edf3" width="720" alt="Quick commands" /></p>
+<p align="center"><img src="https://capsule-render.vercel.app/api?type=waving&color=0:070b14,100:12102a&height=50&section=header&text=Quick%20commands&fontSize=22&fontColor=e6edf3&animation=twinkling" width="720" alt="Quick commands" /></p>
 
 
 ```powershell
@@ -90,7 +90,7 @@ powershell -ExecutionPolicy Bypass -File C:\Users\enter\OneDrive\Projects\groks-
 ---
 
 <p align="center"><img src="docs/readme-divider.svg" width="720" alt="" /></p>
-<p align="center"><img src="https://capsule-render.vercel.app/api?type=rect&color=070b14&height=50&section=header&text=What%20never%20goes%20on%20GitHub&fontSize=22&fontColor=e6edf3" width="720" alt="What never goes on GitHub" /></p>
+<p align="center"><img src="https://capsule-render.vercel.app/api?type=waving&color=0:070b14,100:12102a&height=50&section=header&text=What%20never%20goes%20on%20GitHub&fontSize=22&fontColor=e6edf3&animation=twinkling" width="720" alt="What never goes on GitHub" /></p>
 
 
 See [EXCLUDED.md](./EXCLUDED.md). **API keys, bank statements, and credentials stay local + OneDrive only** — never in a public or private GitHub repo.
@@ -98,7 +98,7 @@ See [EXCLUDED.md](./EXCLUDED.md). **API keys, bank statements, and credentials s
 ---
 
 <p align="center"><img src="docs/readme-divider.svg" width="720" alt="" /></p>
-<p align="center"><img src="https://capsule-render.vercel.app/api?type=rect&color=070b14&height=50&section=header&text=Backup%20status%20legend&fontSize=22&fontColor=e6edf3" width="720" alt="Backup status legend" /></p>
+<p align="center"><img src="https://capsule-render.vercel.app/api?type=waving&color=0:070b14,100:12102a&height=50&section=header&text=Backup%20status%20legend&fontSize=22&fontColor=e6edf3&animation=twinkling" width="720" alt="Backup status legend" /></p>
 
 
 | Status | Meaning |
@@ -112,7 +112,7 @@ See [EXCLUDED.md](./EXCLUDED.md). **API keys, bank statements, and credentials s
 ---
 
 <p align="center"><img src="docs/readme-divider.svg" width="720" alt="" /></p>
-<p align="center"><img src="https://capsule-render.vercel.app/api?type=rect&color=070b14&height=50&section=header&text=Desktop%20layout%20policy&fontSize=22&fontColor=e6edf3" width="720" alt="Desktop layout policy" /></p>
+<p align="center"><img src="https://capsule-render.vercel.app/api?type=waving&color=0:070b14,100:12102a&height=50&section=header&text=Desktop%20layout%20policy&fontSize=22&fontColor=e6edf3&animation=twinkling" width="720" alt="Desktop layout policy" /></p>
 
 
 - **Icons stay on the Desktop** — that's your launch pad.
