@@ -1,9 +1,36 @@
 <p align="center">
-  <img src="https://img.shields.io/badge/Status-disaster_recovery_hub-4ade80?style=for-the-badge&labelColor=181411" alt="Status"/>
-  <img src="https://img.shields.io/badge/Owner-Angela_Hudson-ff6eb4?style=for-the-badge&labelColor=181411" alt="Owner"/>
-  <img src="https://img.shields.io/badge/Maintainer-Grok_in_Cursor-9b7cff?style=for-the-badge&labelColor=181411" alt="Maintainer"/>
+  <img src="docs/readme-banner.svg" alt="Workspace Backup — Disaster recovery manifest and sync hub for Angela's OneDrive Projects workspace." width="720" />
 </p>
 
+<p align="center">
+  <strong>Disaster recovery manifest and sync hub for Angela's OneDrive Projects workspace.</strong>
+</p>
+
+<p align="center">
+  <a href="https://github.com/DaCameraGirl/workspace-backup"><img src="https://img.shields.io/badge/Code-GitHub-58a6ff?style=for-the-badge&logo=github&logoColor=white" alt="Source code" /></a>
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/type-ops manifest-58a6ff?style=flat-square" alt="type-ops manifest" />
+  <img src="https://img.shields.io/badge/storage-OneDrive-0078D4?style=flat-square&logo=microsoft&logoColor=white" alt="storage-OneDrive" />
+</p>
+
+### Languages
+
+<p align="center">
+  <img src="https://img.shields.io/badge/PowerShell-100%25-5391FE?style=flat-square&logo=github&logoColor=white" alt="PowerShell" />
+</p>
+
+### Stack
+
+<p align="center">
+  <img src="https://img.shields.io/badge/PowerShell-sync-5391FE?style=flat-square" alt="PowerShell-sync" />
+  <img src="https://img.shields.io/badge/DR-manifest-bc8cff?style=flat-square" alt="DR-manifest" />
+</p>
+
+<p align="center">
+  Built by <strong>Angela Hudson</strong> · <a href="https://github.com/DaCameraGirl">DaCameraGirl</a>
+</p>
 # workspace-backup
 
 **Insurance policy for Angela's PC.** If this machine is stolen, crashes, or dies — this repo tells you where every project lives, what's already on GitHub, what stays local-only, and how to push the rest.
@@ -17,7 +44,9 @@
 
 ---
 
-## Where your stuff lives now
+<p align="center"><img src="docs/readme-divider.svg" width="720" alt="" /></p>
+<p align="center"><img src="https://capsule-render.vercel.app/api?type=rect&color=070b14&height=50&section=header&text=Where%20your%20stuff%20lives%20now&fontSize=22&fontColor=e6edf3" width="720" alt="Where your stuff lives now" /></p>
+
 
 | Location | What |
 |----------|------|
@@ -28,7 +57,9 @@
 
 ---
 
-## If your PC dies tomorrow
+<p align="center"><img src="docs/readme-divider.svg" width="720" alt="" /></p>
+<p align="center"><img src="https://capsule-render.vercel.app/api?type=rect&color=070b14&height=50&section=header&text=If%20your%20PC%20dies%20tomorrow&fontSize=22&fontColor=e6edf3" width="720" alt="If your PC dies tomorrow" /></p>
+
 
 1. Sign into **OneDrive** on a new machine — Projects folder restores automatically.
 2. Clone this repo: `git clone https://github.com/DaCameraGirl/workspace-backup.git`
@@ -39,7 +70,9 @@
 
 ---
 
-## Quick commands
+<p align="center"><img src="docs/readme-divider.svg" width="720" alt="" /></p>
+<p align="center"><img src="https://capsule-render.vercel.app/api?type=rect&color=070b14&height=50&section=header&text=Quick%20commands&fontSize=22&fontColor=e6edf3" width="720" alt="Quick commands" /></p>
+
 
 ```powershell
 # Refresh manifest (safe, read-only audit)
@@ -56,13 +89,17 @@ powershell -ExecutionPolicy Bypass -File C:\Users\enter\OneDrive\Projects\groks-
 
 ---
 
-## What never goes on GitHub
+<p align="center"><img src="docs/readme-divider.svg" width="720" alt="" /></p>
+<p align="center"><img src="https://capsule-render.vercel.app/api?type=rect&color=070b14&height=50&section=header&text=What%20never%20goes%20on%20GitHub&fontSize=22&fontColor=e6edf3" width="720" alt="What never goes on GitHub" /></p>
+
 
 See [EXCLUDED.md](./EXCLUDED.md). **API keys, bank statements, and credentials stay local + OneDrive only** — never in a public or private GitHub repo.
 
 ---
 
-## Backup status legend
+<p align="center"><img src="docs/readme-divider.svg" width="720" alt="" /></p>
+<p align="center"><img src="https://capsule-render.vercel.app/api?type=rect&color=070b14&height=50&section=header&text=Backup%20status%20legend&fontSize=22&fontColor=e6edf3" width="720" alt="Backup status legend" /></p>
+
 
 | Status | Meaning |
 |--------|---------|
@@ -74,7 +111,9 @@ See [EXCLUDED.md](./EXCLUDED.md). **API keys, bank statements, and credentials s
 
 ---
 
-## Desktop layout policy
+<p align="center"><img src="docs/readme-divider.svg" width="720" alt="" /></p>
+<p align="center"><img src="https://capsule-render.vercel.app/api?type=rect&color=070b14&height=50&section=header&text=Desktop%20layout%20policy&fontSize=22&fontColor=e6edf3" width="720" alt="Desktop layout policy" /></p>
+
 
 - **Icons stay on the Desktop** — that's your launch pad.
 - **Folders live in `OneDrive\Projects`** — not cluttering the desktop.
